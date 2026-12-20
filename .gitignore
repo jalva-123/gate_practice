@@ -1,0 +1,6 @@
+output/*.raw
+output/*.mhd
+output/*.root
+output/*.png
+__pycache__/
+*.pyc
